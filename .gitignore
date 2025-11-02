@@ -1,0 +1,17 @@
+Win32/
+__history/
+__recovery/
+__astcache/
+.vscode/
+*.obj
+*.exe
+*.dll
+*.tds
+*.dcu
+*.dcp
+*.pbl
+*.local
+*.identcache
+*.bak
+*.tmp
+*.logusercbproj.local
