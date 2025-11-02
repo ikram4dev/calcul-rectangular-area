@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/02 10:22:49.000.837,=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Project2PCH1.h</Transaction>
+    <Transaction>2025/11/02 10:22:50.000.756,=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit2.cpp</Transaction>
+    <Transaction>2025/11/02 10:23:08.000.797,=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit3.cpp</Transaction>
+    <Transaction>2025/11/02 10:50:43.000.936,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit2.dfm=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit2.dfm</Transaction>
+    <Transaction>2025/11/02 10:50:43.000.936,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit2.h=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit2.h</Transaction>
+    <Transaction>2025/11/02 10:50:43.000.936,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit2.cpp=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit2.cpp</Transaction>
+    <Transaction>2025/11/02 10:50:48.000.989,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit3.h=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit3.h</Transaction>
+    <Transaction>2025/11/02 10:50:48.000.989,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Unit3.cpp=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit3.cpp</Transaction>
+    <Transaction>2025/11/02 10:50:52.000.212,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Project2PCH1.h=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Project2PCH1.h</Transaction>
+    <Transaction>2025/11/02 10:50:55.000.293,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\Project2.cbproj=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Project2.cbproj</Transaction>
+    <Transaction>2025/11/02 11:11:18.000.922,C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit3.cpp=</Transaction>
+    <Transaction>2025/11/02 11:11:39.000.465,=C:\Users\hp\OneDrive\Documents\Embarcadero\Studio\Projects\recteiangle\Unit3.cpp</Transaction>
+  </Transactions>
+</BorlandProject>

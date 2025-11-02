@@ -1,0 +1,16 @@
+//---------------------------------------------------------------------------
+
+#pragma hdrstop
+
+#include "Unit3.h"
+#inclde <Vcl.Dialogs.hpp>
+//---------------------------------------------------------------------------
+#pragma package(smart_init)
+float TRectangle::surface(){
+return longer*largeur;
+}
+void TRectangle::afficherSurface(){
+String  re= ToDouble().surface();
+
+ShowMessage("the sureface is: "+ re);
+}

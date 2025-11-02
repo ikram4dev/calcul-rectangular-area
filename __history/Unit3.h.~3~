@@ -1,0 +1,15 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit3H
+#define Unit3H
+//---------------------------------------------------------------------------
+class TRectangle{
+public:
+	float longer;
+	float largeur;
+	float result;
+    float surface();
+	void afficherSurface();
+private:
+};
+#endif
